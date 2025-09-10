@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Resume Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Resume Builder</h1>
+
+    <div class="resume-builder">
+      <!-- Form Section -->
+      <form class="resume-form">
+        <h2>Enter Your Details</h2>
+        <label>Full Name:</label>
+        <input type="text" placeholder="John Doe" required />
+
+        <label>Email:</label>
+        <input type="email" placeholder="you@example.com" required />
+
+        <label>Phone:</label>
+        <input type="tel" placeholder="+1 234 567 8901" required />
+
+        <label>Education:</label>
+        <textarea placeholder="B.Sc in Computer Science from XYZ University" required></textarea>
+
+        <label>Experience:</label>
+        <textarea placeholder="Software Developer at ABC Corp (2019-2023)" required></textarea>
+
+        <label>Skills:</label>
+        <input type="text" placeholder="HTML, CSS, JavaScript" required />
+
+        <button type="submit">Build Resume</button>
+      </form>
+
+      <!-- Resume Preview Section -->
+      <div class="resume-preview">
+        <h2>Resume Preview</h2>
+        <div class="resume-box">
+          <h3>John Doe</h3>
+          <p><strong>Email:</strong> you@example.com</p>
+          <p><strong>Phone:</strong> +1 234 567 8901</p>
+          <h4>Education</h4>
+          <p>B.Sc in Computer Science from XYZ University</p>
+          <h4>Experience</h4>
+          <p>Software Developer at ABC Corp (2019-2023)</p>
+          <h4>Skills</h4>
+          <p>HTML, CSS, JavaScript</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
